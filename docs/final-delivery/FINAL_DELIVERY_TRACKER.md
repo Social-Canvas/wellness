@@ -21,7 +21,7 @@ Dates are 13 December 2026 unless noted. No percentages.
 | Plan card live-class wording | Waiting on the client | 13 Dec 2026 | Editable in Admin, then Content. Do not change it in code. |
 | Homepage FAQ live-access answers | Waiting on the client | 13 Dec 2026 | FAQ 3 and FAQ 4. Editable in Admin, then Content. |
 | Journal, grocery list, quiz, 3-month limit | Not in the product | 13 Dec 2026 | The three-month expiry is not built. Leave them off the Reset page. |
-| Turnstile | Off | Checked 13 Dec 2026 | Keys are not in Vercel production. Steps are in the technical handover. |
+| Turnstile | Off | Rechecked 19:56 IST (14:26 UTC) | No Cloudflare access on the developer machine. Production still has 24 env names and no Turnstile keys. Widget not created. `www` redirects to the apex. Steps are in the technical handover. |
 | Paid orders | None | 13 Dec 2026 | 0 orders. 1 complimentary subscription. Stripe events on file are test mode only. |
 | Trial date, time, and Zoom link | Waiting on the client | 13 Dec 2026 | Nothing is scheduled. Admin, then Live Sessions, can add it. |
 | Meta ads access | Waiting on the client | 13 Dec 2026 | Not connected. |
@@ -56,7 +56,7 @@ The client edits these in the admin UI. A code deploy is not required after Save
 
 Owned outside this repository. Nothing here was transferred.
 
-- Turnstile: Cloudflare widget for elevate-healthsolutions.com, then `TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY` in Vercel production, then a redeploy. Keys are absent, so the challenge is skipped.
+- Turnstile: still off. Someone with the Cloudflare account creates a Managed widget for `elevate-healthsolutions.com` (not `www`; pre-clearance off), then `TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY` go in Vercel Production only, then production is redeployed from `c64bf83`. `NEXT_PUBLIC_TURNSTILE_SITE_KEY` is not required. The challenge stays skipped until both keys exist.
 - Google Tag Manager Consent Initialization inside GTM-54JKK6HG. `gtm.js` still loads before a choice and still loads after Essential only.
 - Stripe, in Deepa's account. Promo codes are created there. The developer is a team member, not the account owner.
 - GitHub, Vercel, and Supabase on pm.socialcanvas@gmail.com.
