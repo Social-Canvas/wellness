@@ -407,6 +407,7 @@ test("public trial page does not print the Stripe approval note", () => {
   assert.doesNotMatch(page, /Catalog amount/)
   assert.doesNotMatch(page, /LIVE_BREATHWORK_TRIAL_CONFIRMATION_NEEDED/)
   assert.doesNotMatch(page, /isLiveBreathworkTrialPriceApproved/)
+  assert.doesNotMatch(page, /ongoing weekly access/)
   assert.match(page, /No upcoming trial sessions/)
 })
 
