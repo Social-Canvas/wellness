@@ -55,9 +55,20 @@ The four recordings already published are Inner Child Healing, Manifestation Bre
 
 Admin, then Live Sessions. Add the title, start time, and Zoom link, then publish. Nothing is scheduled today, so the public trial page correctly says no session is open.
 
-## Reset page
+## Reset page and checkout
 
 The Reset page lists the Welcome video and the 21 meditations that are already in the course. Journal, grocery list, quiz, and a three-month limit are not in the product, so they are not on the page. That list is in the site code, not in Admin, then Content.
+
+Checkout for the Reset uses that same lesson list. It does not use the product description stored in the database.
+
+The stored description is still editable, and it still has the older sentence about a grocery list and a quiz until someone changes it. That field also appears if the product is shown in the shop.
+
+1. Open Admin, then Products.
+2. Edit 7-Day Reset.
+3. Replace Description with: Welcome video and 21 guided meditations: morning, afternoon, and evening for days 1-7.
+4. Save.
+
+Do not add a journal, grocery list, quiz, or a three-month limit unless those files and that rule actually exist.
 
 ## Promo codes
 

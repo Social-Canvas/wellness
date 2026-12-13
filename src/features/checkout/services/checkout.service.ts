@@ -12,6 +12,8 @@ import {
 import { getPublishedProductDetail } from "@/features/shop/services/shop.service"
 import type { ShopProductDetail } from "@/features/shop/types"
 import { formatProductPrice } from "@/features/shop/utils/format-product"
+import { RESET_PRODUCT_SLUG } from "@/features/checkout/constants/destinations"
+import { RESET_CHECKOUT_DESCRIPTION } from "@/lib/constants/elevate-brand"
 
 import type { CheckoutConsentType } from "../utils/checkout-urls"
 
@@ -168,7 +170,10 @@ export async function resolveCheckoutConsentContext(input: {
     data: {
       type: "product",
       itemName: product.title,
-      itemDescription: product.description,
+      itemDescription:
+        product.slug === RESET_PRODUCT_SLUG
+          ? RESET_CHECKOUT_DESCRIPTION
+          : product.description,
       priceLabel: formatProductPrice(product.priceAmount, product.currency),
       returnTo,
       productSlug: product.slug,

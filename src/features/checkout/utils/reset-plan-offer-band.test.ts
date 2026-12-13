@@ -185,6 +185,10 @@ test("Reset landing lists the published Welcome lesson and 21 meditations", () =
   assert.match(brand, /Morning meditation, days 1-7/)
   assert.match(brand, /Afternoon regroup, days 1-7/)
   assert.match(brand, /Evening meditation, days 1-7/)
+  assert.match(brand, /RESET_CHECKOUT_DESCRIPTION/)
+  const checkout = read("src/features/checkout/services/checkout.service.ts")
+  assert.match(checkout, /RESET_CHECKOUT_DESCRIPTION/)
+  assert.match(checkout, /RESET_PRODUCT_SLUG/)
   for (const missing of ["journal", "grocery", "quiz", "3 month", "three month"]) {
     assert.equal(
       page.toLowerCase().includes(missing),
