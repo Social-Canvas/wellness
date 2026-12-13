@@ -11,13 +11,17 @@ This close finishes the agreed site, not a new product phase.
 - Cookie consent, a privacy page, and an educational disclaimer exist.
 - Bot rate limits have been recording since 16 November 2026. 44 older retreat leads are flagged. One later lead is unreviewed and was not deleted.
 
-## Local commits on 13 December 2026, not deployed
+## Deployed 13 December 2026, 18:41 IST (13:11 UTC)
+
+Production commit `23ad75b89457fa5695b8040ba82f7e596773a64a` (pull request 13, squash merge). Vercel production deployment `dpl_BaAssoT4PPHT7hfEpA6Am1Rip3ra` is Ready on elevate-healthsolutions.com.
+
+## What that deploy contains
 
 - Terms and Refund pages are unchanged in this release. Production still shows the placeholders. A separate pull request removes them only after the client supplies approved copy or approves the removal. Privacy stays either way.
 - The cookie banner no longer tells visitors about tag-manager setup.
 - The live trial page no longer shows an internal price note. Checkout still refuses an unapproved price.
 - The Reset page names the Welcome video and the 21 meditations.
-- Commit `c63cf4f` changes a few public sentences the editor cannot change so they no longer promise weekly live classes. Plan cards and FAQs were left for the client to edit.
+- A few public sentences the editor cannot change no longer promise weekly live classes. Plan cards and FAQs were left for the client to edit. Those edits are inside the same squash commit, not a separate hash on `main`.
 
 ## Not in this close
 
