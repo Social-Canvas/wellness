@@ -1,0 +1,22 @@
+# Final delivery tracker
+
+Dates are 13 December 2026 unless noted. No percentages.
+
+| Item | Status | Date | Notes |
+|---|---|---|---|
+| Deepa admin access | Done | 8 Aug 2026 account; role Admin confirmed 13 Dec 2026 | allenpharmacist@gmail.com. Last sign-in 19 Nov 2026. No new signup. |
+| Ritika super admins | Done | Confirmed 13 Dec 2026 | elevate.ritika@gmail.com and ritika.bizz@gmail.com. |
+| Four breathwork recordings in the library | Done | Published 6 Aug 2026 | Inner Child Healing, Manifestation Breathwork, Trauma Healing, Visualization. |
+| Activate Money Mindset audio | Not published | Drive file dated 23 Jun 2026 | Not a recorded-session row. Publish only if Deepa asks. |
+| Reset Welcome + 21 meditations | Done in the library | Confirmed 13 Dec 2026 | All published with playback. |
+| Reset landing lists those lessons | Done in local commits | 13 Dec 2026 | Not deployed. |
+| Cookie banner without setup notes | Done in local commits | 13 Dec 2026 | Not deployed. |
+| Terms and Refund placeholders removed | Done in local commits | 13 Dec 2026 | Not deployed. Approved wording still needed before those pages return. |
+| Live trial page without internal Stripe notes | Done in local commits | 13 Dec 2026 | Not deployed. No session is scheduled, so there is no buy button. |
+| Certificates hidden | Done | Confirmed 13 Dec 2026 | Public /certificate is a 404. |
+| Plan card live-class wording | Waiting on the client | 13 Dec 2026 | Editable in Admin, then Content. Do not change it in code. |
+| Homepage FAQ live-access answers | Waiting on the client | 13 Dec 2026 | FAQ 3 and FAQ 4. Editable in Admin, then Content. |
+| Journal, grocery list, quiz, 3-month limit | Not in the product | 13 Dec 2026 | Do not put them on the Reset page. |
+| Turnstile | Off | Checked 13 Dec 2026 | Keys are not in Vercel production. Steps are in the technical handover. |
+| Paid orders | None | 13 Dec 2026 | 0 orders. 1 complimentary subscription. Stripe events on file are test mode only. |
+| Infrastructure transfer | Not in this close | 13 Dec 2026 | No accounts were moved. |
