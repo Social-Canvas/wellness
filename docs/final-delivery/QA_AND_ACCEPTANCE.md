@@ -1,8 +1,8 @@
 # QA and acceptance
 
-Checked locally on 13 December 2026. Not deployed.
+Production was checked on 13 December 2026, 18:41 IST (13:11 UTC), commit `23ad75b`.
 
-## Accept when these are true on production after deploy
+## Checked on production
 
 1. The cookie banner has no mention of a tag manager or a missing setup step. Essential only and Allow analytics still dismiss it.
 2. `/terms` and `/refund` still show the placeholder that approved copy is not on file. That is expected for this release. Privacy still loads. The footer still says the content is educational and not medical advice.
@@ -19,6 +19,12 @@ Checked locally on 13 December 2026. Not deployed.
 - 44 flagged retreat leads. One later unflagged retreat lead was not deleted.
 - 22 Reset lessons published with playback. Four recorded sessions published.
 
-## Local checks before this commit
+## Production smoke test, 13 December 2026, 18:45 IST
 
-`npm test`, `tsc --noEmit`, eslint, and `next build` were run after the code edits. Re-run them if anything else changes before deploy.
+Pass: cookie banner text, Essential only and Allow analytics (localStorage `elevate_cookie_choice` is `essential` or `analytics`; banner stays dismissed on reload; dataLayer `cookie_consent` is denied or granted). Pass: `/reset` included list. Pass: `/live-breathwork` unavailable state with no amount. Pass: `/certificate` 404. Pass: `/terms` and `/refund` still show the placeholders. Pass: login and forgot-password load. Pass: Reset checkout consent opens and was not submitted. Pass: phone-width `/reset`, `/programs`, and the cookie banner do not overflow.
+
+Not run while signed in: Admin, then Content. An anonymous visit to `/admin` and `/admin/content` redirects to login. No password was reset and Deepa was not signed in.
+
+Google Tag Manager's script still loads before either choice. Declining analytics does not stop `gtm.js`. The container itself must gate tags. That was not changed.
+
+The Reset checkout step still describes a grocery list and a quiz. That text was already on the product. It was not edited.

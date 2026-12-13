@@ -9,7 +9,9 @@
 - Reset journal, grocery list, quiz, and a three-month cutoff are not in the product.
 - Activate Money Mindset audio is in Drive and is not published.
 - Most core-course lesson rows have no playable video.
-- Turnstile is off until the two environment variables are set.
+- Turnstile is off until `TURNSTILE_SITE_KEY` (or `NEXT_PUBLIC_TURNSTILE_SITE_KEY`) and `TURNSTILE_SECRET_KEY` are set and the site is redeployed.
+- Google Tag Manager (`GTM-54JKK6HG`) loads on every page before a consent choice. Declining analytics stores that choice and pushes `cookie_consent` with analytics denied. It does not block the container. A Consent Initialization tag inside GTM is still required if tags must wait for consent. GTM was not changed.
+- The Reset checkout step still shows older product text that mentions a grocery list and a quiz. The landing page does not. That product text was not changed in this deploy.
 - There are 0 paid orders. Stripe events stored in the database are test mode.
 - Google Drive is not connected to the library.
 - No page builder or colour editor. See the layout guide.

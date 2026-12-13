@@ -1,12 +1,12 @@
 # Technical handover
 
-Production site: https://elevate-healthsolutions.com. Repo: Social-Canvas/wellness. Shippable branch: `fix/closure-public-copy`. Legal removal is not on this branch.
+Production site: https://elevate-healthsolutions.com. Repo: Social-Canvas/wellness.
 
-## Commits in this release
+Deployed 13 December 2026, 18:41 IST (13:11 UTC). Production commit `23ad75b89457fa5695b8040ba82f7e596773a64a` from pull request 13. Vercel deployment `dpl_BaAssoT4PPHT7hfEpA6Am1Rip3ra` is Ready.
 
-- `c95b14a` Cookie banner and live-trial page no longer show internal notes.
-- `3a9f8ad` Reset page lists the published Welcome lesson and 21 meditations.
-- `4a379ae` removes hardcoded public sentences the editor cannot change (nonprofit benefits, programs subtitle, trial empty state). Plan-card defaults and `site_content` rows were not edited.
+## What is in that release
+
+The earlier branch commits were squashed. They are not separate commits on `main`. The release contains the cookie-banner change, the Reset lesson list, the hardcoded public sentences the editor cannot change, and these docs. Plan-card defaults and `site_content` rows were not edited.
 
 Terms and Refund placeholders stay on production. Commit `27e9882` is a separate pull request. Do not merge it until the client supplies approved copy or explicitly approves taking those pages down. Privacy stays in either case.
 
