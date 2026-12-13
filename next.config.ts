@@ -23,6 +23,16 @@ const nextConfig: NextConfig = {
         destination: "/reset",
         permanent: false,
       },
+      {
+        source: "/terms",
+        destination: "/",
+        permanent: false,
+      },
+      {
+        source: "/refund",
+        destination: "/",
+        permanent: false,
+      },
     ]
   },
   images: {
