@@ -131,12 +131,13 @@ export const RETREATS_PRIVATE_EVENTS = {
   ctaHref: "/retreats",
 } as const
 
-/** Retained for reference; Reset / VIP / retreats cards no longer render these. */
+/** Published Reset course contents. Cards no longer render this list. */
 export const RESET_PLAN_CTA_FEATURES = [
-  "7-day nervous system reset",
-  "Guided breathwork foundations",
-  "Tools to exit survival mode",
-  "Your gateway into Elevate",
+  "Welcome video",
+  "21 guided meditations",
+  "Morning meditation, days 1-7",
+  "Afternoon regroup, days 1-7",
+  "Evening meditation, days 1-7",
 ] as const
 
 /** Retained for reference; VIP card no longer renders these. */
