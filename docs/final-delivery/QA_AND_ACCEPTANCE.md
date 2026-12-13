@@ -1,0 +1,24 @@
+# QA and acceptance
+
+Checked locally on 13 December 2026. Not deployed.
+
+## Accept when these are true on production after deploy
+
+1. The cookie banner has no mention of a tag manager or a missing setup step. Essential only and Allow analytics still dismiss it.
+2. `/terms` and `/refund` do not show "approved copy is not on file". Privacy still loads. The footer still says the content is educational and not medical advice.
+3. Checkout still shows that same educational disclaimer. It never linked to Terms or Refunds, so those links are not missing from checkout.
+4. `/live-breathwork` has no catalog amount and no Stripe approval sentence. With no session scheduled, it says no upcoming trial session is open.
+5. `/reset` lists the Welcome video and the 21 guided meditations, and does not list a journal, grocery list, quiz, or a three-month limit.
+6. Signup is name, email, and password. `/certificate` stays a 404.
+7. Deepa can open Admin, then Content, and Admin, then Recorded Sessions.
+8. Plan cards still show the current live-class lines until someone edits them in Admin, then Content.
+
+## Already true in production data, unchanged by this close
+
+- 0 orders, 1 complimentary subscription, no paid subscription.
+- 44 flagged retreat leads. One later unflagged retreat lead was not deleted.
+- 22 Reset lessons published with playback. Four recorded sessions published.
+
+## Local checks before this commit
+
+`npm test`, `tsc --noEmit`, eslint, and `next build` were run after the code edits. Re-run them if anything else changes before deploy.
