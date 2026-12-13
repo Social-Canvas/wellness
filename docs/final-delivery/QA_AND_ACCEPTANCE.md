@@ -27,4 +27,4 @@ Not run while signed in: Admin, then Content. An anonymous visit to `/admin` and
 
 Google Tag Manager's script still loads before either choice. Declining analytics does not stop `gtm.js`. The container itself must gate tags. That was not changed.
 
-The Reset checkout step still describes a grocery list and a quiz. That text was already on the product. It was not edited.
+Checked again at 18:53 IST on commit `2ad0a87`. The Reset consent step now says Welcome video and 21 guided meditations. The educational disclaimer and Continue to checkout are still there. No payment was made. `/reset`, `/terms`, and `/refund` were unchanged.

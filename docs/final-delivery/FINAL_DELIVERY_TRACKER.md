@@ -10,6 +10,7 @@ Dates are 13 December 2026 unless noted. No percentages.
 | Activate Money Mindset audio | Not published | Drive file dated 23 Jun 2026 | Not a recorded-session row. Publish only if Deepa asks. |
 | Reset Welcome + 21 meditations | Done in the library | Confirmed 13 Dec 2026 | All published with playback. |
 | Reset landing lists those lessons | Live | 13 Dec 2026, 18:41 IST (13:11 UTC) | Deployed in `23ad75b`. |
+| Reset checkout description matches those lessons | Live | 13 Dec 2026, 18:53 IST (13:23 UTC) | Deployed in `2ad0a87`. The stored product description was not changed. |
 | Cookie banner without setup notes | Live | 13 Dec 2026, 18:41 IST (13:11 UTC) | Deployed in `23ad75b`. Consent is stored in localStorage, not a cookie. |
 | Terms and Refund placeholders | Still on production | 13 Dec 2026 | Removal is a separate pull request and is not in this release. Pages stay up until the client supplies approved copy or explicitly approves taking them down. |
 | Live trial page without internal Stripe notes | Live | 13 Dec 2026, 18:41 IST (13:11 UTC) | Deployed in `23ad75b`. No session is scheduled, so there is no buy button. |
