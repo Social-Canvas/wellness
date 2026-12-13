@@ -28,13 +28,19 @@ export default function ResetLandingPage() {
           <p className="text-base leading-relaxed text-ink-soft sm:text-lg">
             {RESET_PLAN.description}
           </p>
-          <ul className="grid gap-2 text-sm text-ink sm:grid-cols-2">
-            {RESET_PLAN_CTA_FEATURES.map((feature) => (
-              <li key={feature} className="rounded-[var(--radius-card)] border border-line bg-surface px-4 py-3">
-                {feature}
-              </li>
-            ))}
-          </ul>
+          <div className="space-y-3">
+            <h2 className="font-display text-2xl font-medium text-ink">Included</h2>
+            <ul className="grid gap-2 text-sm text-ink sm:grid-cols-2">
+              {RESET_PLAN_CTA_FEATURES.map((feature) => (
+                <li
+                  key={feature}
+                  className="rounded-[var(--radius-card)] border border-line bg-surface px-4 py-3"
+                >
+                  {feature}
+                </li>
+              ))}
+            </ul>
+          </div>
           <p className="text-sm text-ink-soft">
             One-time purchase of {RESET_PLAN.priceLabel}. Membership plans stay on{" "}
             <Link href="/programs" className="font-semibold text-blue">
