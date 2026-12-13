@@ -56,7 +56,7 @@ The client edits these in the admin UI. A code deploy is not required after Save
 
 Owned outside this repository. Nothing here was transferred.
 
-- Turnstile: still off. Someone with the Cloudflare account creates a Managed widget for `elevate-healthsolutions.com` (not `www`; pre-clearance off), then `TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY` go in Vercel Production only, then production is redeployed from `c64bf83`. `NEXT_PUBLIC_TURNSTILE_SITE_KEY` is not required. The challenge stays skipped until both keys exist.
+- Turnstile: still off. Someone with the Cloudflare account creates a Managed widget for `elevate-healthsolutions.com` (not `www`; pre-clearance off), then `TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY` go in Vercel Production only, then that production deployment is redeployed. `NEXT_PUBLIC_TURNSTILE_SITE_KEY` is not required. The challenge stays skipped until both keys exist.
 - Google Tag Manager Consent Initialization inside GTM-54JKK6HG. `gtm.js` still loads before a choice and still loads after Essential only.
 - Stripe, in Deepa's account. Promo codes are created there. The developer is a team member, not the account owner.
 - GitHub, Vercel, and Supabase on pm.socialcanvas@gmail.com.

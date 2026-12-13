@@ -10,7 +10,7 @@ Later the same day:
 - Pull request 16, commit `2ad0a87a52bba77a8ee3e2b8d8ddd7f57314d7b4`, production ready 18:53 IST (13:23 UTC). Reset checkout text.
 - Pull request 17, commit `4b1d350b22106791d86ec40dd9c060f979ee0a6f`, 18:55 IST (13:25 UTC). Docs only.
 - Pull request 18, commit `2d5f8b32bdd815ca20ae4dbaf78fb2f3e262e8eb`, 19:03 IST (13:33 UTC). Docs only.
-- Pull request 19, commit `c64bf8328b48954b24db1d80df2eb5af41bcf931`, merged 19:47 IST (14:17 UTC). Docs and inspected screenshots. This is the production commit to redeploy when Turnstile keys are added.
+- Pull request 19, commit `c64bf8328b48954b24db1d80df2eb5af41bcf931`, merged 19:47 IST (14:17 UTC). Docs and inspected screenshots.
 
 ## What pull request 13 contains
 
@@ -50,7 +50,7 @@ Then paste those values in Vercel, team social-canvas, project wellness, Product
 7. Add `TURNSTILE_SITE_KEY` and set it to the site key.
 8. Add `TURNSTILE_SECRET_KEY` and set it to the secret key.
 9. Do not add `NEXT_PUBLIC_TURNSTILE_SITE_KEY`. Do not change any other variable. Do not add these names to Preview or Development for this step.
-10. Redeploy the current production deployment (commit `c64bf83`, pull request 19). A new variable is not visible to the running deployment until that redeploy. Do not change application code.
+10. Redeploy the production deployment that is current after these variables are saved. A new variable is not visible to the running deployment until that redeploy. Do not change application code.
 
 The widget is rendered on these logged-out forms: `/signup`, `/retreats`, `/vip`, `/free-taster`, `/private-events`, and `/private-events?intent=nonprofit-partnership`. After the redeploy, a visit should show the human-check widget. A submit with no token, or with a fake token, is rejected with "Please confirm you are human and try again." Stop before a real signup or enquiry so production does not gain a new account or lead.
 
