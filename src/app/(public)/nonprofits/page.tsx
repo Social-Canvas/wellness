@@ -32,7 +32,7 @@ const partnershipBenefits = buildNonprofitMembershipBenefits(platinumFeatures)
 export const metadata: Metadata = buildPublicPageMetadata({
   title: "Nonprofit Partnerships",
   description:
-    "Explore Elevate nonprofit partnerships that provide sponsored access to programs, live sessions, recorded resources, and supportive wellness experiences.",
+    "Explore Elevate nonprofit partnerships that provide sponsored access to programs, recorded resources, and supportive wellness experiences.",
   path: "/nonprofits",
 })
 

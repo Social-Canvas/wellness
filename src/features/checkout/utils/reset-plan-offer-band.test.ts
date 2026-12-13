@@ -174,6 +174,31 @@ test("Reset Plan customer-facing component copy has no em dash", () => {
   assert.equal(NEW_DESCRIPTION.includes(EM_DASH), false)
 })
 
+test("Reset landing lists the published Welcome lesson and 21 meditations", () => {
+  const page = read("src/app/(public)/reset/page.tsx")
+  const brand = read("src/lib/constants/elevate-brand.ts")
+
+  assert.match(page, /Included/)
+  assert.match(page, /RESET_PLAN_CTA_FEATURES/)
+  assert.match(brand, /Welcome video/)
+  assert.match(brand, /21 guided meditations/)
+  assert.match(brand, /Morning meditation, days 1-7/)
+  assert.match(brand, /Afternoon regroup, days 1-7/)
+  assert.match(brand, /Evening meditation, days 1-7/)
+  for (const missing of ["journal", "grocery", "quiz", "3 month", "three month"]) {
+    assert.equal(
+      page.toLowerCase().includes(missing),
+      false,
+      `reset page mentions ${missing}`
+    )
+    assert.equal(
+      brand.slice(brand.indexOf("RESET_PLAN_CTA_FEATURES"), brand.indexOf("RESET_PLAN_CTA_FEATURES") + 400).toLowerCase().includes(missing),
+      false,
+      `included list mentions ${missing}`
+    )
+  }
+})
+
 test("mobile editorial stack places image before copy", () => {
   const cta = read("src/components/marketing/cta-band.tsx")
 

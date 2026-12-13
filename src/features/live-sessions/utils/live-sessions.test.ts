@@ -1,5 +1,8 @@
 import assert from "node:assert/strict"
+import { readFileSync } from "node:fs"
+import { dirname, join } from "node:path"
 import { test } from "node:test"
+import { fileURLToPath } from "node:url"
 
 import {
   LIVE_BREATHWORK_TRIAL_CATALOG_AMOUNT_CENTS,
@@ -394,4 +397,29 @@ test("nonprofit billing tier constant separates seats from content", async () =>
       /Platinum-equivalent/i.test(b)
     )
   )
+})
+
+test("public trial page does not print the Stripe approval note", () => {
+  const page = readFileSync(
+    join(dirname(fileURLToPath(import.meta.url)), "../../../app/(public)/live-breathwork/page.tsx"),
+    "utf8"
+  )
+  assert.doesNotMatch(page, /Catalog amount/)
+  assert.doesNotMatch(page, /LIVE_BREATHWORK_TRIAL_CONFIRMATION_NEEDED/)
+  assert.doesNotMatch(page, /isLiveBreathworkTrialPriceApproved/)
+  assert.doesNotMatch(page, /ongoing weekly access/)
+  assert.match(page, /No upcoming trial sessions/)
+})
+
+test("cookie banner does not print the tag-manager implementation note", () => {
+  const banner = readFileSync(
+    join(dirname(fileURLToPath(import.meta.url)), "../../../components/legal/cookie-consent.tsx"),
+    "utf8"
+  )
+  assert.match(banner, /event: "cookie_consent"/)
+  assert.match(banner, /Essential only/)
+  assert.match(banner, /Allow analytics/)
+  assert.doesNotMatch(banner, /Consent Initialization/)
+  assert.doesNotMatch(banner, /GTM/)
+  assert.doesNotMatch(banner, /tag manager/i)
 })

@@ -190,9 +190,8 @@ export function buildNonprofitMembershipBenefits(
   void platinumFeatures
   return [
     "Elevate course and recorded-session library",
-    "Access to live virtual classes",
+    "Session replays",
     "Platinum-equivalent membership privileges",
-    "Included in-person experience according to the current Platinum configuration",
     "Individual participant accounts",
     "Organization administrator dashboard",
     "Seat and member management",
