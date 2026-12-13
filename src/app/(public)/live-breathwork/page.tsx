@@ -12,11 +12,6 @@ import {
   type LiveBreathworkOfferState,
 } from "@/features/checkout/utils/live-breathwork-offer-state"
 import { isLiveMembershipAccess } from "@/features/checkout/utils/membership-plan-cta-state"
-import {
-  LIVE_BREATHWORK_TRIAL_CATALOG_AMOUNT_CENTS,
-  LIVE_BREATHWORK_TRIAL_CONFIRMATION_NEEDED,
-  isLiveBreathworkTrialPriceApproved,
-} from "@/lib/constants/live-breathwork-trial"
 import { getEffectiveMembership } from "@/server/services/membership.service"
 import { buildPublicPageMetadata } from "@/lib/seo/site-seo"
 
@@ -41,7 +36,6 @@ export default async function LiveBreathworkTrialPage() {
     listTrialOpenLiveSessions(),
     getCurrentProfile(),
   ])
-  const priceApproved = isLiveBreathworkTrialPriceApproved()
 
   // subscriptions.user_id / registrations.user_id are profiles.id
   const userId = profileResult.success ? profileResult.data.id : null
@@ -88,13 +82,6 @@ export default async function LiveBreathworkTrialPage() {
         same live Zoom session members attend. Trial access does not include
         membership, recordings, or future sessions. After the session you can
         share feedback and explore Elevate memberships.
-      </p>
-      <p className="mt-3 text-sm text-ink">
-        Catalog amount: $
-        {(LIVE_BREATHWORK_TRIAL_CATALOG_AMOUNT_CENTS / 100).toFixed(0)}
-        {priceApproved
-          ? " (approved in app config for sandbox checkout when a Price ID is set)."
-          : `. ${LIVE_BREATHWORK_TRIAL_CONFIRMATION_NEEDED}`}
       </p>
 
       <div className="mt-10 space-y-4">
