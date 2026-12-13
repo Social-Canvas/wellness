@@ -131,6 +131,10 @@ export const RETREATS_PRIVATE_EVENTS = {
   ctaHref: "/retreats",
 } as const
 
+/** Checkout uses this instead of the stored product description. */
+export const RESET_CHECKOUT_DESCRIPTION =
+  "Welcome video and 21 guided meditations: morning, afternoon, and evening for days 1-7." as const
+
 /** Published Reset course contents. Cards no longer render this list. */
 export const RESET_PLAN_CTA_FEATURES = [
   "Welcome video",

@@ -571,7 +571,7 @@ values
   (
     '7-day-reset',
     '7-Day Reset',
-    'Holistic wellness grocery list, manifestation breathwork, stress and inflammation quiz, and community access.',
+    'Welcome video and 21 guided meditations: morning, afternoon, and evening for days 1-7.',
     'masterclass',
     'paid',
     4700,
