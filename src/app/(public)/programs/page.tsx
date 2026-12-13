@@ -271,7 +271,7 @@ export default async function ProgramsPage({ searchParams }: ProgramsPageProps) 
           <SectionHeader
             eyebrow="Programs & sessions"
             title="Build on your membership"
-            subtitle="Focused programs and live sessions that deepen specific phases of your healing journey."
+            subtitle="Recorded programs you can add alongside a membership."
           />
 
           <div className="mt-9 grid grid-cols-1 gap-5 min-[861px]:grid-cols-2">

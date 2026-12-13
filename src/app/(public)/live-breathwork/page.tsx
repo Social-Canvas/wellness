@@ -94,8 +94,8 @@ export default async function LiveBreathworkTrialPage() {
             No upcoming trial sessions are open right now.{" "}
             <Link href="/programs#memberships" className="underline">
               Explore memberships
-            </Link>{" "}
-            for ongoing weekly access.
+            </Link>
+            .
           </p>
         ) : (
           sessions.map((session) => {
