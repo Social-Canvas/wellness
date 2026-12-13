@@ -50,11 +50,8 @@ export function CookieConsent() {
     <div className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-surface px-4 py-4 shadow-lg">
       <div className="mx-auto flex max-w-5xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-ink-soft">
-          This site loads Google Tag Manager for product analytics. Essential
-          cookies keep sign-in and checkout working. Your choice is sent to the
-          tag manager as cookie_consent. A Consent Initialization tag in the
-          client&apos;s GTM container is still required before that choice can
-          block analytics tags.
+          Essential cookies keep sign-in and checkout working. You can also
+          allow analytics cookies.
         </p>
         <div className="flex shrink-0 gap-2">
           <button
