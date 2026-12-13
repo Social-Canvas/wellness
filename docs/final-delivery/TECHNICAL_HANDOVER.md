@@ -1,13 +1,14 @@
 # Technical handover
 
-Production site: https://elevate-healthsolutions.com. Repo: Social-Canvas/wellness. Local branch with this close: `fix/unpublish-unapproved-legal-pages`. Not pushed as of 13 December 2026.
+Production site: https://elevate-healthsolutions.com. Repo: Social-Canvas/wellness. Shippable branch: `fix/closure-public-copy`. Legal removal is not on this branch.
 
-## Safe local commits to review before deploy
+## Commits in this release
 
-- `27e9882` Terms and Refund placeholders removed. `/terms` and `/refund` redirect home. Privacy stays.
-- `56b889d` Cookie banner and live-trial page no longer show internal notes.
-- `2537657` Reset page lists the published Welcome lesson and 21 meditations.
-- `c63cf4f` removes hardcoded public sentences the editor cannot change (nonprofit benefits, programs subtitle, trial empty state). Plan-card defaults and `site_content` rows were not edited.
+- `c95b14a` Cookie banner and live-trial page no longer show internal notes.
+- `3a9f8ad` Reset page lists the published Welcome lesson and 21 meditations.
+- `4a379ae` removes hardcoded public sentences the editor cannot change (nonprofit benefits, programs subtitle, trial empty state). Plan-card defaults and `site_content` rows were not edited.
+
+Terms and Refund placeholders stay on production. Commit `27e9882` is a separate pull request. Do not merge it until the client supplies approved copy or explicitly approves taking those pages down. Privacy stays in either case.
 
 No database migration is required for these commits. Do not deploy membership wording from code. The client edits that in Admin, then Content.
 

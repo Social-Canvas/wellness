@@ -2,7 +2,7 @@
 
 13 December 2026. This close does not include ongoing maintenance.
 
-- Approved Terms and Refund text does not exist. The placeholder pages are removed rather than replaced with invented legal copy. Privacy and the educational disclaimer remain.
+- Approved Terms and Refund text does not exist. Production still shows the placeholder pages. They stay until the client supplies approved copy or explicitly approves removing them. That removal is a separate pull request, not this release. Privacy and the educational disclaimer remain.
 - Core, Gold, and Platinum cards, and homepage FAQ 3 and FAQ 4, still mention live access until the client edits them. The editor can do that without a deploy. Code defaults were left in place so a content reset matches today's database.
 - Member screens still describe live sessions and quotas. Session scheduling was left as it is. No live class is scheduled.
 - The public trial page still explains a one-time live session for when a date exists. With no date, it only says none is open.

@@ -13,7 +13,7 @@ This close finishes the agreed site, not a new product phase.
 
 ## Local commits on 13 December 2026, not deployed
 
-- Unapproved Terms and Refund pages are removed. Those URLs redirect home. Privacy stays.
+- Terms and Refund pages are unchanged in this release. Production still shows the placeholders. A separate pull request removes them only after the client supplies approved copy or approves the removal. Privacy stays either way.
 - The cookie banner no longer tells visitors about tag-manager setup.
 - The live trial page no longer shows an internal price note. Checkout still refuses an unapproved price.
 - The Reset page names the Welcome video and the 21 meditations.

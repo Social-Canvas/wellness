@@ -5,7 +5,7 @@ Checked locally on 13 December 2026. Not deployed.
 ## Accept when these are true on production after deploy
 
 1. The cookie banner has no mention of a tag manager or a missing setup step. Essential only and Allow analytics still dismiss it.
-2. `/terms` and `/refund` do not show "approved copy is not on file". Privacy still loads. The footer still says the content is educational and not medical advice.
+2. `/terms` and `/refund` still show the placeholder that approved copy is not on file. That is expected for this release. Privacy still loads. The footer still says the content is educational and not medical advice.
 3. Checkout still shows that same educational disclaimer. It never linked to Terms or Refunds, so those links are not missing from checkout.
 4. `/live-breathwork` has no catalog amount and no Stripe approval sentence. With no session scheduled, it says no upcoming trial session is open.
 5. `/reset` lists the Welcome video and the 21 guided meditations, and does not list a journal, grocery list, quiz, or a three-month limit.

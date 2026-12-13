@@ -11,7 +11,7 @@ Dates are 13 December 2026 unless noted. No percentages.
 | Reset Welcome + 21 meditations | Done in the library | Confirmed 13 Dec 2026 | All published with playback. |
 | Reset landing lists those lessons | Done in local commits | 13 Dec 2026 | Not deployed. |
 | Cookie banner without setup notes | Done in local commits | 13 Dec 2026 | Not deployed. |
-| Terms and Refund placeholders removed | Done in local commits | 13 Dec 2026 | Not deployed. Approved wording still needed before those pages return. |
+| Terms and Refund placeholders | Still on production | 13 Dec 2026 | Removal is a separate pull request and is not in this release. Pages stay up until the client supplies approved copy or explicitly approves taking them down. |
 | Live trial page without internal Stripe notes | Done in local commits | 13 Dec 2026 | Not deployed. No session is scheduled, so there is no buy button. |
 | Certificates hidden | Done | Confirmed 13 Dec 2026 | Public /certificate is a 404. |
 | Plan card live-class wording | Waiting on the client | 13 Dec 2026 | Editable in Admin, then Content. Do not change it in code. |
