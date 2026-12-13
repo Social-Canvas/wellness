@@ -27,6 +27,11 @@ Production commit `23ad75b89457fa5695b8040ba82f7e596773a64a` (pull request 13, s
 
 Production commit `2ad0a87a52bba77a8ee3e2b8d8ddd7f57314d7b4` (pull request 16). The Reset consent step now names the Welcome video and the 21 meditations. The product description row in the database was not edited. An admin can still change that row under Admin, then Products.
 
+## Docs-only releases the same day
+
+- Pull request 15, commit `952f2d8`, 18:46 IST (13:16 UTC).
+- Pull request 17, commit `4b1d350`, 18:55 IST (13:25 UTC).
+
 ## Not in this close
 
 Page builder, colour editor, account transfers, a 3-month access cutoff, missing Reset PDFs, a Start Here video on the public page, live Stripe price changes, and deleting leads.

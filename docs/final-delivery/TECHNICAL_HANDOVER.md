@@ -4,11 +4,17 @@ Production site: https://elevate-healthsolutions.com. Repo: Social-Canvas/wellne
 
 Deployed 13 December 2026, 18:41 IST (13:11 UTC). Production commit `23ad75b89457fa5695b8040ba82f7e596773a64a` from pull request 13. Vercel deployment `dpl_BaAssoT4PPHT7hfEpA6Am1Rip3ra` is Ready.
 
-## What is in that release
+Later the same day:
+
+- Pull request 15, commit `952f2d826d53752a54ebcdfaf66a8b86a94792da`, 18:46 IST (13:16 UTC). Docs only.
+- Pull request 16, commit `2ad0a87a52bba77a8ee3e2b8d8ddd7f57314d7b4`, production ready 18:53 IST (13:23 UTC). Reset checkout text.
+- Pull request 17, commit `4b1d350b22106791d86ec40dd9c060f979ee0a6f`, 18:55 IST (13:25 UTC). Docs only.
+
+## What pull request 13 contains
 
 The earlier branch commits were squashed. They are not separate commits on `main`. The release contains the cookie-banner change, the Reset lesson list, the hardcoded public sentences the editor cannot change, and these docs. Plan-card defaults and `site_content` rows were not edited.
 
-Terms and Refund placeholders stay on production. Commit `27e9882` is a separate pull request. Do not merge it until the client supplies approved copy or explicitly approves taking those pages down. Privacy stays in either case.
+Terms and Refund placeholders stay on production. Pull request 14 holds commit `27e9882` and is not merged. Do not merge it until the client supplies approved copy or explicitly approves taking those pages down. Privacy stays in either case.
 
 No database migration is required for these commits. Do not deploy membership wording from code. The client edits that in Admin, then Content.
 
