@@ -18,8 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/private-events",
     "/live-breathwork",
     "/privacy",
-    "/terms",
-    "/refund",
     "/reset",
   ] as const
 
